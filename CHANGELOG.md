@@ -74,7 +74,7 @@ Most of the features are linked to product specific issues. Please have a look o
 
 :::note
 
-- The product `Release Checks` [issues](https://github.com/eclipse-tractusx/sig-release/issues?q=is%3Aissue%20milestone%3A26.09%20%22Release%20Checks%22) for each product have been updated to reflect the new versions of the components included in this release. Please refer to these issues for detailed information on the updates.
+- The product `Release Checks` [issues](https://github.com/eclipse-tractusx/sig-release/issues?q=is%3Aissue%20milestone%3A26.12%20%22Release%20Checks%22) for each product have been updated to reflect the new versions of the components included in this release. Please refer to these issues for detailed information on the updates.
 
 :::
 
@@ -196,6 +196,14 @@ No model version changed its `metadata.json` status to `deprecated` (or `invalid
 The repository moved from SAMM CLI 2.11.1 to SAMM CLI 2.16.0. New models should use SAMM 2.2.0; models already in progress can still be released with SAMM 2.1.0.
 
 :::
+
+## NOTICE
+
+This work is licensed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+- SPDX-License-Identifier: CC-BY-4.0
+- SPDX-FileCopyrightText: 2026 Contributors to the Eclipse Foundation
+- Source URL: <https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/blob/main/blog-changelog/2026-12-02-release-26.12.md>
 
 ## [26.09] - 2026-09-16
 
